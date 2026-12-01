@@ -1,0 +1,36 @@
+.grid-container {
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+}
+
+.grid-row {
+    display: grid;
+    grid-template-columns: 250px 1fr 1fr;
+    align-items: center;
+    padding: 10px;
+}
+
+.grid-row p {
+    margin: 0;
+}
+
+.bg-lightgrey {
+    background-color: lightgrey;
+}
+
+.bg-darkerlightgrey {
+    background-color: rgb(130, 138, 146);
+}
+
+.bg-lightslategrey {
+    background-color: lightslategrey;
+}
+
+.size16x16 {
+    width: 128px;
+    height: 128px;
+
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
