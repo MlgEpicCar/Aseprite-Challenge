@@ -1,38 +1,52 @@
-.grid-container {
-    display: flex;
-    flex-direction: column;
+/* (Font: Big Money - nw)
+ $$$$$$\    $$\               $$\                                                                                    
+$$  __$$\   $$ |              $$ |                                                                                   
+$$ /  \__|$$$$$$\   $$\   $$\ $$ | $$$$$$\   $$$$$$$\     $$$$$$$\  $$$$$$$\  $$$$$$$\                               
+\$$$$$$\  \_$$  _|  $$ |  $$ |$$ |$$  __$$\ $$  _____|   $$  _____|$$  _____|$$  _____|                              
+ \____$$\   $$ |    $$ |  $$ |$$ |$$$$$$$$ |\$$$$$$\     $$ /      \$$$$$$\  \$$$$$$\                                
+$$\   $$ |  $$ |$$\ $$ |  $$ |$$ |$$   ____| \____$$\    $$ |       \____$$\  \____$$\                               
+\$$$$$$  |  \$$$$  |\$$$$$$$ |$$ |\$$$$$$$\ $$$$$$$  |$$\\$$$$$$$\ $$$$$$$  |$$$$$$$  |                              
+ \______/    \____/  \____$$ |\__| \_______|\_______/ \__|\_______|\_______/ \_______/                               
+                    $$\   $$ |                                                                                       
+                    \$$$$$$  |                                                                                       
+                     \______/                                                                                        
 
-    width: fit-content;
-    margin: 0 auto;
-}
+$$\                       $$\      $$\ $$\           $$$$$$$$\           $$\            $$$$$$\                      
+$$ |                      $$$\    $$$ |$$ |          $$  _____|          \__|          $$  __$$\                     
+$$$$$$$\  $$\   $$\       $$$$\  $$$$ |$$ | $$$$$$\  $$ |       $$$$$$\  $$\  $$$$$$$\ $$ /  \__| $$$$$$\   $$$$$$\  
+$$  __$$\ $$ |  $$ |      $$\$$\$$ $$ |$$ |$$  __$$\ $$$$$\    $$  __$$\ $$ |$$  _____|$$ |       \____$$\ $$  __$$\ 
+$$ |  $$ |$$ |  $$ |      $$ \$$$  $$ |$$ |$$ /  $$ |$$  __|   $$ /  $$ |$$ |$$ /      $$ |       $$$$$$$ |$$ |  \__|
+$$ |  $$ |$$ |  $$ |      $$ |\$  /$$ |$$ |$$ |  $$ |$$ |      $$ |  $$ |$$ |$$ |      $$ |  $$\ $$  __$$ |$$ |      
+$$$$$$$  |\$$$$$$$ |      $$ | \_/ $$ |$$ |\$$$$$$$ |$$$$$$$$\ $$$$$$$  |$$ |\$$$$$$$\ \$$$$$$  |\$$$$$$$ |$$ |      
+\_______/  \____$$ |      \__|     \__|\__| \____$$ |\________|$$  ____/ \__| \_______| \______/  \_______|\__|      
+          $$\   $$ |                       $$\   $$ |          $$ |                                                  
+          \$$$$$$  |                       \$$$$$$  |          $$ |                                                  
+           \______/                         \______/           \__|                                                                                               
+
+Last Updated 12/2/2026
+Added Marquee section
+
+TODO: 
+- Add better way to scale pixel art (if statements and shit)
+- Make marquee better
+- Find some kind of solution for some pixel art not being as wide as others
+
+*/
+
+/*
+ $$$$$$\                                                   $$\ 
+$$  __$$\                                                  $$ |
+$$ /  \__| $$$$$$\  $$$$$$$\   $$$$$$\   $$$$$$\  $$$$$$\  $$ |
+$$ |$$$$\ $$  __$$\ $$  __$$\ $$  __$$\ $$  __$$\ \____$$\ $$ |
+$$ |\_$$ |$$$$$$$$ |$$ |  $$ |$$$$$$$$ |$$ |  \__|$$$$$$$ |$$ |
+$$ |  $$ |$$   ____|$$ |  $$ |$$   ____|$$ |     $$  __$$ |$$ |
+\$$$$$$  |\$$$$$$$\ $$ |  $$ |\$$$$$$$\ $$ |     \$$$$$$$ |$$ |
+ \______/  \_______|\__|  \__| \_______|\__|      \_______|\__|  */
 
 .title {
     text-align: center;
     font-weight: bold;
     font-size: 20;
-}
-
-.grid-row {
-    display: grid;
-    grid-template-columns: 200px 1fr 1fr;
-    align-items: center;
-    padding: 10px;
-}
-
-.grid-row p {
-    margin: 0;
-}
-
-.bg-lightgrey {
-    background-color: lightgrey;
-}
-
-.bg-darkerlightgrey {
-    background-color: rgb(130, 138, 146);
-}
-
-.bg-lightslategrey {
-    background-color: lightslategrey;
 }
 
 .size16x16 {
@@ -55,3 +69,118 @@
     align-items: center;
     gap: 3px;
   }
+
+/*
+ $$$$$$\            $$\       $$\ 
+$$  __$$\           \__|      $$ |
+$$ /  \__| $$$$$$\  $$\  $$$$$$$ |
+$$ |$$$$\ $$  __$$\ $$ |$$  __$$ |
+$$ |\_$$ |$$ |  \__|$$ |$$ /  $$ |
+$$ |  $$ |$$ |      $$ |$$ |  $$ |
+\$$$$$$  |$$ |      $$ |\$$$$$$$ |
+ \______/ \__|      \__| \_______|  */
+
+.grid-container {
+    display: flex;
+    flex-direction: column;
+
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.grid-row {
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr;
+    align-items: center;
+    padding: 10px;
+}
+
+.grid-row p {
+    margin: 0;
+}
+
+/* 
+$$\      $$\                                                             
+$$$\    $$$ |                                                            
+$$$$\  $$$$ | $$$$$$\   $$$$$$\   $$$$$$\  $$\   $$\  $$$$$$\   $$$$$$\  
+$$\$$\$$ $$ | \____$$\ $$  __$$\ $$  __$$\ $$ |  $$ |$$  __$$\ $$  __$$\ 
+$$ \$$$  $$ | $$$$$$$ |$$ |  \__|$$ /  $$ |$$ |  $$ |$$$$$$$$ |$$$$$$$$ |
+$$ |\$  /$$ |$$  __$$ |$$ |      $$ |  $$ |$$ |  $$ |$$   ____|$$   ____|
+$$ | \_/ $$ |\$$$$$$$ |$$ |      \$$$$$$$ |\$$$$$$  |\$$$$$$$\ \$$$$$$$\ 
+\__|     \__| \_______|\__|       \____$$ | \______/  \_______| \_______|
+                                       $$ |                              
+                                       $$ |                              
+                                       \__|                              */
+
+.marquee-wrapper {
+    width: 100%;
+    height: 32px; /* height of the pixel art AFTER being scaled up*/
+
+    position: relative;
+    overflow: hidden;
+}
+
+.marquee {
+    display: flex;
+    width: max-content;
+
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    animation: marquee 5s linear infinite; /* The "5s" part controls the speed of the animation */
+    gap: 10px;
+}
+
+.marquee-content {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    white-space: nowrap;
+    gap: 10px;
+}
+
+.marquee-content img { /* Temp fix, will need weird ass solution later */
+    width: 32px;
+    height: 32px;
+
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+@keyframes marquee {
+    /* Runs for 50% of the length of the contents within the marquee div */
+    /* MAKE SURE MARQUEE DIV CONTENTS IS AN EVEN NUMBER OR ELSE UGLY TEARING OCCURS */
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/*
+ $$$$$$\            $$\                     $$\                     
+$$  __$$\           $$ |                    \__|                    
+$$ /  \__| $$$$$$\  $$ | $$$$$$\   $$$$$$\  $$\ $$$$$$$\   $$$$$$\  
+$$ |      $$  __$$\ $$ |$$  __$$\ $$  __$$\ $$ |$$  __$$\ $$  __$$\ 
+$$ |      $$ /  $$ |$$ |$$ /  $$ |$$ |  \__|$$ |$$ |  $$ |$$ /  $$ |
+$$ |  $$\ $$ |  $$ |$$ |$$ |  $$ |$$ |      $$ |$$ |  $$ |$$ |  $$ |
+\$$$$$$  |\$$$$$$  |$$ |\$$$$$$  |$$ |      $$ |$$ |  $$ |\$$$$$$$ |
+ \______/  \______/ \__| \______/ \__|      \__|\__|  \__| \____$$ |
+                                                          $$\   $$ |
+                                                          \$$$$$$  |
+                                                           \______/  
+(ignore how cooked it is) */
+
+.bg-lightgrey {
+    background-color: lightgrey;
+}
+
+.bg-darkerlightgrey {
+    background-color: rgb(130, 138, 146);
+}
+
+.bg-lightslategrey {
+    background-color: lightslategrey;
+}
